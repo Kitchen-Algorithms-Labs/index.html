@@ -1,7 +1,4 @@
-# index.html
-Service-code-sandbox
-# RULES.md - AraNet Architecture & Execution Contract
-
+# AraNet Architecture & Execution Contract
 ## 1. Runtime & Constraints
 - Language: Pure Java 21+. No external build dependencies (Zero Maven/Gradle runtime libraries).
 - Target: GraalVM Native Image compilation to a standalone, zero-dependency binary.
